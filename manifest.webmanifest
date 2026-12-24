@@ -1,0 +1,13 @@
+{
+  "name": "شجرة أمنيات",
+  "short_name": "شجرة أمنيات",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06120e",
+  "theme_color": "#06120e",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
